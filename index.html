@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Web Audio Drum Machine</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>🥁 Drum Machine</h1>
+
+      <!-- Transport controls -->
+      <div class="controls">
+        <button id="play">▶ Play</button>
+        <span id="bpm">120 BPM</span>
+      </div>
+
+      <!-- Drum grid -->
+      <div class="grid">
+        <!-- Each row represents a drum track -->
+        <div class="row" data-sound="kick">
+          <span>Kick</span>
+          <div class="steps"></div>
+        </div>
+
+        <div class="row" data-sound="snare">
+          <span>Snare</span>
+          <div class="steps"></div>
+        </div>
+
+        <div class="row" data-sound="hihat">
+          <span>Hi-Hat</span>
+          <div class="steps"></div>
+        </div>
+
+        <div class="row" data-sound="clap">
+          <span>Clap</span>
+          <div class="steps"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
